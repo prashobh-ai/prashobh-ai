@@ -81,7 +81,7 @@ Contributed to internal enterprise AI initiatives focused on enabling organizati
 ## 🤝 Let's Connect
 
 - Website: https://www.prashobhpaul.com
-- LinkedIn: www.linkedin.com/in/prashobhpaul
+- LinkedIn: [prashobhpaul](https://www.linkedin.com/in/prashobh-paul-00715578/)
 - GitHub: https://github.com/prashobh-ai
 
 ---
